@@ -4,9 +4,9 @@
 
 FarmGuard Lite is an ESP32-based IoT system designed to detect animal intrusion in agricultural fields, particularly during night-time conditions.
 
-The system uses a dual-sensor detection mechanism combining a PIR motion sensor and an HC-SR04 ultrasonic sensor to identify and verify potential intrusion events. A two-node architecture consisting of a child node and a parent node enables wireless communication through ESP-NOW without requiring an internet connection.
+The system uses a dual-sensor detection mechanism combining a PIR motion sensor and an HC-SR04 ultrasonic sensor to identify and verify potential intrusion events. A two-node architecture consisting of a Child Node and a Parent Node enables wireless communication through ESP-NOW without requiring an internet connection.
 
-When an intrusion is verified, the parent node activates a buzzer, LED and OLED display to provide immediate audio-visual alerts.
+When an intrusion is verified, the Parent Node activates a buzzer, LED and OLED display to provide immediate audio-visual alerts.
 
 The project also incorporates a solar-powered energy architecture to support operation in agricultural environments with limited access to conventional electricity.
 
@@ -16,7 +16,7 @@ The project also incorporates a solar-powered energy architecture to support ope
 - Implement dual-sensor verification using PIR and ultrasonic sensors.
 - Reduce false alerts by combining motion detection with distance measurement.
 - Establish wireless communication between two ESP32 nodes using ESP-NOW.
-- Generate immediate alerts through a buzzer, LED and OLED display.
+- Generate alerts through a buzzer, LED and OLED display.
 - Explore solar-powered operation for remote agricultural applications.
 
 ## System Architecture
@@ -25,9 +25,9 @@ The system consists of two main nodes:
 
 ### 1. Child Node – Intrusion Detection
 
-The child node is responsible for monitoring the surroundings and detecting potential intrusion events.
+The Child Node is responsible for monitoring the surroundings and detecting potential intrusion events.
 
-Components:
+**Components:**
 - ESP32 microcontroller
 - PIR sensor (HC-SR501)
 - Ultrasonic sensor (HC-SR04)
@@ -36,15 +36,15 @@ The PIR sensor detects movement, while the ultrasonic sensor measures the distan
 
 ### 2. Parent Node – Alert Generation
 
-The parent node receives intrusion information from the child node through ESP-NOW communication.
+The Parent Node receives intrusion information from the Child Node through ESP-NOW communication.
 
-Components:
+**Components:**
 - ESP32 microcontroller
 - Buzzer
 - LED
 - OLED display
 
-When an intrusion alert is received, the parent node activates audio-visual indicators and displays the system status.
+When an intrusion alert is received, the Parent Node activates audio-visual indicators and displays the system status.
 
 ## Hardware Components
 
@@ -70,13 +70,13 @@ When an intrusion alert is received, the parent node activates audio-visual indi
 
 ## Working Principle
 
-1. The child node continuously monitors the surrounding area.
+1. The Child Node continuously monitors the surrounding area.
 2. The PIR sensor detects movement based on changes in infrared radiation.
 3. The HC-SR04 ultrasonic sensor measures the distance of the detected object.
 4. The system uses both sensor outputs for intrusion verification.
 5. The ESP32 processes the detection information.
-6. The child node transmits the alert to the parent node using ESP-NOW.
-7. The parent node receives the alert and activates the buzzer and LED.
+6. The Child Node transmits the alert to the Parent Node using ESP-NOW.
+7. The Parent Node receives the alert and activates the buzzer and LED.
 8. The OLED display provides corresponding status information.
 
 ## Power Management
@@ -96,6 +96,7 @@ This arrangement is intended to support energy-efficient operation in agricultur
 The project involved simulation, hardware integration and functional testing of the major system modules.
 
 The implementation included:
+
 - PIR sensor interfacing with ESP32.
 - Ultrasonic sensor interfacing with ESP32.
 - Dual-sensor detection and verification.
@@ -110,7 +111,7 @@ According to the project report:
 - PIR-based motion detection was observed to function correctly.
 - Ultrasonic distance measurements responded as expected.
 - ESP-NOW communication between the two nodes was successfully demonstrated.
-- The parent node generated audio-visual alerts upon receiving intrusion information.
+- The Parent Node generated audio-visual alerts upon receiving intrusion information.
 - The OLED display provided system status messages.
 - The dual-sensor approach helped reduce false alerts by verifying motion with distance measurements.
 
@@ -140,21 +141,16 @@ My primary contribution focused on the hardware integration and testing of the s
 
 ## Project Details
 
-**Project Name:** FarmGuard Lite – Animal Intrusion Alert for Night Crops
-
-**Controller:** ESP32
-
-**Detection Sensors:** PIR (HC-SR501) and Ultrasonic (HC-SR04)
-
-**Communication:** ESP-NOW
-
-**Alert Mechanisms:** Buzzer, LED and OLED Display
-
-**Power Architecture:** Solar Panel, CN3791 MPPT, 1S BMS and 18650 Li-ion Battery
-
-**Domain:** Embedded Systems, IoT and Smart Agriculture
-
-**Institution:** VIT Bhopal University
+| Parameter | Details |
+|---|---|
+| Project Name | FarmGuard Lite – Animal Intrusion Alert for Night Crops |
+| Controller | ESP32 |
+| Detection Sensors | PIR (HC-SR501) and Ultrasonic (HC-SR04) |
+| Communication | ESP-NOW |
+| Alert Mechanisms | Buzzer, LED and OLED Display |
+| Power Architecture | Solar Panel, CN3791 MPPT, 1S BMS and 18650 Li-ion Battery |
+| Domain | Embedded Systems, IoT and Smart Agriculture |
+| Institution | VIT Bhopal University |
 
 ## Repository Structure
 
@@ -162,16 +158,31 @@ My primary contribution focused on the hardware integration and testing of the s
 FarmGuard-Lite-Animal-Intrusion-Alert-System/
 │
 ├── README.md
+│
 ├── Source_Code/
+│   ├── README.md
+│   ├── Child_Node/
+│   │   ├── README.md
+│   │   └── Child_Node.ino
+│   │
+│   └── Parent_Node/
+│       ├── README.md
+│       └── Parent_Node.ino
+│
 ├── Circuit_Diagrams/
-├── Simulation/
-├── Hardware_Images/
+│   ├── README.md
+│   └── Circuit_Diagram_Files
+│
 ├── Power_Management/
-├── Project_Report/
-└── Working_Demo/
+│   └── README.md
+│
+└── Project_Report/
+    ├── README.md
+    └── FarmGuard_Lite_Project_Report.pdf
 ```
+
+*Note: The filenames shown above are illustrative. Your actual uploaded filenames may differ.*
 
 ## Disclaimer
 
 This project is an academic prototype developed for educational and demonstration purposes. Its reported performance relates to the prototype testing described in the project report and should not be interpreted as a guarantee of performance under all field conditions.
-
