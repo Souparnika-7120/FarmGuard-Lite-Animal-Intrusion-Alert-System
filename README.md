@@ -89,4 +89,89 @@ The project incorporates a solar-powered energy arrangement consisting of:
 - 18650 Li-ion battery (2600mAh)
 - Regulated 5V system supply
 
-This arrangement is intended to support energy-efficient operation
+This arrangement is intended to support energy-efficient operation in agricultural environments.
+
+## Implementation and Testing
+
+The project involved simulation, hardware integration and functional testing of the major system modules.
+
+The implementation included:
+- PIR sensor interfacing with ESP32.
+- Ultrasonic sensor interfacing with ESP32.
+- Dual-sensor detection and verification.
+- Wireless communication between ESP32 nodes.
+- Buzzer, LED and OLED alert integration.
+- Solar-based power system design.
+
+## Results
+
+According to the project report:
+
+- PIR-based motion detection was observed to function correctly.
+- Ultrasonic distance measurements responded as expected.
+- ESP-NOW communication between the two nodes was successfully demonstrated.
+- The parent node generated audio-visual alerts upon receiving intrusion information.
+- The OLED display provided system status messages.
+- The dual-sensor approach helped reduce false alerts by verifying motion with distance measurements.
+
+## Individual Contribution – S Souparnika
+
+**Role: Sensor Integration and Circuit Assembly**
+
+My primary contribution focused on the hardware integration and testing of the sensing unit.
+
+- Interfaced the PIR sensor (HC-SR501) and HC-SR04 ultrasonic sensor with the ESP32 microcontroller.
+- Worked on sensor pin configuration and circuit connections.
+- Assembled the hardware components on a breadboard.
+- Tested PIR-based motion detection under different conditions.
+- Verified ultrasonic sensor distance readings.
+- Analysed sensor outputs to check the coordination of both sensors.
+- Troubleshot wiring errors, inconsistent readings and sensor-performance issues.
+- Refined circuit connections to improve hardware reliability and stability.
+
+## Future Scope
+
+- AI-based animal classification.
+- Long-range wireless communication.
+- Mobile-based intrusion notifications.
+- Enhanced remote monitoring.
+- Improved node health and fault monitoring.
+- Web-based dashboard for system status, alerts and data visualization.
+
+## Project Details
+
+**Project Name:** FarmGuard Lite – Animal Intrusion Alert for Night Crops
+
+**Controller:** ESP32
+
+**Detection Sensors:** PIR (HC-SR501) and Ultrasonic (HC-SR04)
+
+**Communication:** ESP-NOW
+
+**Alert Mechanisms:** Buzzer, LED and OLED Display
+
+**Power Architecture:** Solar Panel, CN3791 MPPT, 1S BMS and 18650 Li-ion Battery
+
+**Domain:** Embedded Systems, IoT and Smart Agriculture
+
+**Institution:** VIT Bhopal University
+
+## Repository Structure
+
+```text
+FarmGuard-Lite-Animal-Intrusion-Alert-System/
+│
+├── README.md
+├── Source_Code/
+├── Circuit_Diagrams/
+├── Simulation/
+├── Hardware_Images/
+├── Power_Management/
+├── Project_Report/
+└── Working_Demo/
+```
+
+## Disclaimer
+
+This project is an academic prototype developed for educational and demonstration purposes. Its reported performance relates to the prototype testing described in the project report and should not be interpreted as a guarantee of performance under all field conditions.
+
